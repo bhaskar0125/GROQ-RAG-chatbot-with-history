@@ -1,0 +1,12 @@
+langchain
+langchain-groq
+langchain-openai
+langchain-classic
+streamlit
+dotenv
+langchain-docling
+docling
+docling_parse
+langchain-community
+faiss-cpu
+rank_bm25

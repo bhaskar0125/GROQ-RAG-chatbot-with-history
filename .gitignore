@@ -1,0 +1,36 @@
+# ---------- Secrets (API keys) ----------
+# NEVER upload these to GitHub
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---------- Virtual environment ----------
+.venv/
+venv/
+env/
+
+# ---------- Python cache files ----------
+__pycache__/
+*.py[cod]
+
+# ---------- Jupyter Notebook ----------
+.ipynb_checkpoints/
+
+# ---------- Saved vector stores (if you save FAISS later) ----------
+faiss_index/
+*.faiss
+*.pkl
+
+# ---------- Editor and OS files ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Optional ----------
+# Remove the "#" at the start of a line to stop uploading it.
+# models/
+# GENAI-Task(1-11)-Bhaskar/
+# GENAI-Task(1-11)-Bhaskar.zip
